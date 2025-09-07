@@ -1,0 +1,18 @@
+                   
+
+from typing import TYPE_CHECKING
+
+
+
+if TYPE_CHECKING:
+
+                                                       
+
+    from pandas.io.formats import style
+
+
+
+                                           
+
+    __all__ = ["style"]
+

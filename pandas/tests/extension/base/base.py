@@ -1,0 +1,4 @@
+class BaseExtensionTests:
+
+    pass
+
